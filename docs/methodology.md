@@ -111,6 +111,31 @@ Aggregate unrounded values, then round USD to cents; sums of rounded rows may
 differ by a cent. Demo volume rankings are not actual demand. Normalize package
 ranges before like-for-like comparisons.
 
+## Quarterly rate comparisons
+
+Capture a dated SSL rate snapshot at least once per calendar quarter. Refresh
+sooner when changes to validity, fuel or surcharges warrant it. Keep previous
+snapshots and retain the quote status, equipment, gateway or ramp, service
+scope, currency, and validity for each carrier and lane.
+
+Compare each snapshot with the immediately preceding dated snapshot for the
+same lane and routing. For each carrier with comparable numeric prices in both
+snapshots, calculate the dollar change as current minus previous. Calculate
+the percentage change as `(current - previous) / previous * 100` when the
+previous price is positive. Show changes in quote availability separately and
+leave the price change blank when either snapshot lacks a comparable price.
+
+Show each snapshot's SSL average, contributing carrier names and count, and
+the change between the two averages. If carrier coverage differs, also show
+the change between averages calculated from the carriers with comparable
+prices in both snapshots. This measures price movement within the same set of
+carriers. Leave the same-carrier change blank if the two sets have no
+priced carrier in common.
+
+Use a comparison table with the lane and routing, carrier or average, prior
+and current quote dates and rates, dollar change, percentage change, and
+availability or carrier coverage.
+
 ## Status and historical structure
 
 - Available: numeric scenario price.
