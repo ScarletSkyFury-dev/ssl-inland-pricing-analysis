@@ -48,6 +48,15 @@ equipment type and validity period.
 - Chassis Usage Destination
 - Emergency Fuel Destination Truck
 
+### Maersk direct from the port
+
+For direct port-to-door truck service, add the Haulage price and the Import
+Intermodal Fuel Fee for the quoted equipment and departure date. Compare the
+sum with the displayed Total price.
+
+Record any inclusions in the rate notes. Chassis and waiting time listed as
+included are already covered by the quoted total.
+
 ## Commercial package normalization
 
 Keep the commercial quote and service basis separate from its indicative
