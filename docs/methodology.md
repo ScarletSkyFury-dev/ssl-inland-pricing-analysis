@@ -62,11 +62,14 @@ validity for both quotes.
 3. Subtract the ramp-only subtotal from the Combined Rail subtotal. Record both
    subtotals and the difference as the calculated trucking portion.
 
-### Maersk direct from the port
+### Maersk truck quotes from a port or rail ramp
 
-For direct port-to-door truck service, add the Haulage price and the Import
-Intermodal Fuel Fee for the quoted equipment and departure date. Compare the
-sum with the displayed Total price.
+For a Maersk Truck quote, add the Haulage price and the Import Intermodal Fuel
+Fee for the quoted equipment and departure date. Compare the sum with the
+displayed Total price.
+
+When the quote starts at the inland ramp and ends at the delivery point, use
+the displayed truck total as the ramp-to-door rate.
 
 Record any inclusions in the rate notes. Chassis and waiting time listed as
 included are already covered by the quoted total.
@@ -95,6 +98,7 @@ independently supported inputs rather than this hypothetical adjustment.
 
 Exclude No Service, No Pricing, Pending and routing-incomparable prices. No
 valid price means an undefined average; one valid price is its own average.
+Report the number of carrier prices used in each lane and route average.
 The SSL winner is the lowest comparable available SSL, not the entire market.
 
 `Modeled difference = (SSL average - commercial comparator) * demo container volume`
