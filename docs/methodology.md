@@ -48,6 +48,20 @@ equipment type and validity period.
 - Chassis Usage Destination
 - Emergency Fuel Destination Truck
 
+### Hapag-Lloyd delivery via a rail ramp
+
+Quote door delivery on Combined Rail and quote Rail service to the ramp shown
+on the door quote. Use comparable rail routing, equipment, currency and
+validity for both quotes.
+
+1. On the Combined Rail quote, sum Destination Landfreight, Emergency Fuel
+   Destination, Chassis Usage Destination and Fuel Destination Inland.
+2. On the ramp-only Rail quote, sum Destination Landfreight, Emergency Fuel
+   Destination and Fuel Destination Inland. Include a chassis charge if the
+   ramp-only quote explicitly applies one.
+3. Subtract the ramp-only subtotal from the Combined Rail subtotal. Record both
+   subtotals and the difference as the calculated trucking portion.
+
 ### Maersk direct from the port
 
 For direct port-to-door truck service, add the Haulage price and the Import
