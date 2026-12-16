@@ -22,6 +22,41 @@ Both totals need comparable components. Chassis charged on both sides cancels;
 a missing/differently scoped component needs review. Preserve component detail
 in dated records, including source evidence for any approved public observations.
 
+### MSC direct from the port
+
+Calculate the per-equipment inland rate by adding the three MSC quote lines
+below. Record their amounts and currency with the quote.
+
+- `ONCARRIAGE`
+- `FUEL ESCALATION SURCHARGE`
+- `Chassis usage charge [CUC]`, which may be listed under Import Surcharges
+
+`MSC direct inland rate = ONCARRIAGE + FUEL ESCALATION SURCHARGE + Chassis usage charge (CUC)`
+
+Use only these three lines from the MSC quote. The shipment total may include
+ocean freight, wharfage, port security and other charges. Apply this rule to
+direct port-to-door service.
+
+### Hapag-Lloyd direct from the port
+
+For direct port-to-door service, use the quoted equipment column and sum these
+four destination charges in the same currency. Record each amount with the
+equipment type and validity period.
+
+- Destination Landfreight Truck
+- Fuel Destination Inland Truck
+- Chassis Usage Destination
+- Emergency Fuel Destination Truck
+
+### Maersk direct from the port
+
+For direct port-to-door truck service, add the Haulage price and the Import
+Intermodal Fuel Fee for the quoted equipment and departure date. Compare the
+sum with the displayed Total price.
+
+Record any inclusions in the rate notes. Chassis and waiting time listed as
+included are already covered by the quoted total.
+
 ## Commercial package normalization
 
 Keep the commercial quote and service basis separate from its indicative
