@@ -37,6 +37,20 @@ Use only these three lines from the MSC quote. The shipment total may include
 ocean freight, wharfage, port security and other charges. Apply this rule to
 direct port-to-door service.
 
+### MSC delivery via a rail ramp
+
+Quote the door delivery and the corresponding ramp-only service on comparable
+rail routing, equipment, currency and validity.
+
+Subtract the ramp-only `ONCARRIAGE` and `FUEL ESCALATION SURCHARGE` from the
+same two lines on the rail-plus-door quote. For a trucking benchmark that
+includes chassis, add the applicable delivery `Chassis usage charge [CUC]`
+once. If the same chassis charge appears on both quotes, subtracting the
+two chassis-inclusive totals gives the difference before chassis.
+
+Record the scope used and the component amounts from both quotes. Use the
+same chassis basis for carrier averages and historical comparisons.
+
 ### Hapag-Lloyd direct from the port
 
 For direct port-to-door service, use the quoted equipment column and sum these
