@@ -37,6 +37,17 @@ Use only these three lines from the MSC quote. The shipment total may include
 ocean freight, wharfage, port security and other charges. Apply this rule to
 direct port-to-door service.
 
+### Hapag-Lloyd direct from the port
+
+For direct port-to-door service, use the quoted equipment column and sum these
+four destination charges in the same currency. Record each amount with the
+equipment type and validity period.
+
+- Destination Landfreight Truck
+- Fuel Destination Inland Truck
+- Chassis Usage Destination
+- Emergency Fuel Destination Truck
+
 ## Commercial package normalization
 
 Keep the commercial quote and service basis separate from its indicative
