@@ -22,6 +22,21 @@ Both totals need comparable components. Chassis charged on both sides cancels;
 a missing/differently scoped component needs review. Preserve component detail
 in dated records, including source evidence for any approved public observations.
 
+### MSC direct from the port
+
+Calculate the per-equipment inland rate by adding the three MSC quote lines
+below. Record their amounts and currency with the quote.
+
+- `ONCARRIAGE`
+- `FUEL ESCALATION SURCHARGE`
+- `Chassis usage charge [CUC]`, which may be listed under Import Surcharges
+
+`MSC direct inland rate = ONCARRIAGE + FUEL ESCALATION SURCHARGE + Chassis usage charge (CUC)`
+
+Use only these three lines from the MSC quote. The shipment total may include
+ocean freight, wharfage, port security and other charges. Apply this rule to
+direct port-to-door service.
+
 ## Commercial package normalization
 
 Keep the commercial quote and service basis separate from its indicative
